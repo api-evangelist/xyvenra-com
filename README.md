@@ -64,5 +64,144 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Xyvenra is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://xyvenra.com/
+Xyvenra provides a suite of developer tools under a single account, including AI‑assisted code editing, static site hosting, data tables, a React Native starter, and an app builder. All products share unified authentication and billing, with free tiers and paid plans starting at $6.50 per month. The platform is built by Ouroboros Apps LLC and targets individual developers and small teams looking for an integrated low‑code environment.
+
+**Areas:** DeveloperTools · LowCode · AI · StaticHosting · DataManagement · Mobile · Company
+
+## Xyvenra on APIs.io
+
+Everything profiled for Xyvenra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xyvenra-com/](https://apis.io/providers/xyvenra-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Xyvenra Capabilities API](https://apis.io/apis/xyvenra-com/xyvenra-com-capabilities-api/) — The Capabilities API from Xyvenra, for capabilities.
+- [Xyvenra Data API](https://apis.io/apis/xyvenra-com/xyvenra-com-data-api/) — The Data API from Xyvenra, for data.
+- [Xyvenra Files API](https://apis.io/apis/xyvenra-com/xyvenra-com-files-api/) — The Files API from Xyvenra, for files.
+- [Xyvenra Project app users API](https://apis.io/apis/xyvenra-com/xyvenra-com-project-app-users-api/) — The Project app users API from Xyvenra, for project app users.
+- [Xyvenra Records API](https://apis.io/apis/xyvenra-com/xyvenra-com-records-api/) — The Records API from Xyvenra, for records.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Xyvenra Agentic Access](https://apis.io/agentic-access/xyvenra-com/xyvenra-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [BatchCreate](https://apis.io/schemas/xyvenra-com/xyvenra-com-batch-create/)
+- [FileList](https://apis.io/schemas/xyvenra-com/xyvenra-com-file-list/)
+- [FileMetadata](https://apis.io/schemas/xyvenra-com/xyvenra-com-file-metadata/)
+- [RecordBatchCreateResponse](https://apis.io/schemas/xyvenra-com/xyvenra-com-record-batch-create-response/)
+- [RecordCreateResponse](https://apis.io/schemas/xyvenra-com/xyvenra-com-record-create-response/)
+- [SingleRecordCreate](https://apis.io/schemas/xyvenra-com/xyvenra-com-single-record-create/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Xyvenra Com Context](https://apis.io/jsonld/xyvenra-com/xyvenra-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Xyvenra API Rules](https://apis.io/rules/xyvenra-com/xyvenra-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Xyvenra Authentication](https://apis.io/security/xyvenra-com/xyvenra-com-authentication/)
+- [Xyvenra Domain Security](https://apis.io/security/xyvenra-com/xyvenra-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://xyvenra.com/)
+- [Documentation](https://xyvenra.com/docs)
+- [Getting started](https://xyvenra.com/docs/quickstart)
+- [API reference](https://xyvenra.com/docs/api)
+- [Pricing](https://xyvenra.com/#pricing)
+- [Sign up](https://xyvenra.com/login)
+- [Support](https://xyvenra.com/support)
+- [Changelog](https://xyvenra.com/changelog)
+- [Terms of service](https://xyvenra.com/terms)
+- [Privacy policy](https://xyvenra.com/privacy)
+- [Status](https://xyvenra.com/status)
+
+## API Evangelist rating
+
+**Kin Score 54.4** — strong · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 64.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 38.1 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 36.2 |
+
+**Agent readiness 32.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 22.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xyvenra-com/](https://apis.io/providers/xyvenra-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Xyvenra: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/xyvenra-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
